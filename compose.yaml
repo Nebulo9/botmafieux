@@ -1,0 +1,9 @@
+services:
+  botmafieux:
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+      tags:
+        - nebulo9/botmafieux:v2
+    container_name: botmafieux
+    env_file: ./.env
